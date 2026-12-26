@@ -1,0 +1,5 @@
+createMap(currentMap);
+
+updatePlayerPosition();
+
+updateHUD();

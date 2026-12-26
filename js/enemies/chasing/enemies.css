@@ -1,0 +1,23 @@
+#game .map-enemy {
+  position: absolute;
+  z-index: 20;
+  width: 32px;
+  height: 32px;
+  box-sizing: border-box;
+  background: #a83232;
+  border: 3px solid #571d25;
+  box-shadow: inset -5px -5px 0 #79232c, 2px 3px 0 #241b18;
+  image-rendering: pixelated;
+  pointer-events: none;
+}
+
+#game .map-enemy::after {
+  content: "";
+  position: absolute;
+  top: -8px;
+  left: -3px;
+  width: 32px;
+  height: 4px;
+  border: 1px solid #241b18;
+  background: linear-gradient(to right, #e34b4b 0 var(--enemy-health), #351f1f var(--enemy-health) 100%);
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Tile Game</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #111;
+    }
+
+    #game {
+      display: grid;
+      width: max-content;
+      border: 3px solid #222;
+    }
+
+    .tile {
+      width: 50px;
+      height: 50px;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      image-rendering: pixelated;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    .object {
+      position: absolute;
+      width: 35px;
+      height: 35px;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      image-rendering: pixelated;
+      z-index: 10;
+    }
+
+    .grass {
+      background:
+        repeating-linear-gradient(
+          45deg,
+          #3f8f3f 0px,
+          #3f8f3f 5px,
+          #4ea84e 5px,
+          #4ea84e 10px
+        );
+    }
+
+    .stone {
+      background-image: url(
+        "https://grizly.club/uploads/posts/2023-01/1673072381_grizly-club-p-tekstura-kamennogo-pola-pikselnaya-31.jpg"
+      );
+    }
+
+    .water {
+      background-image: url(
+        "https://i.pinimg.com/736x/53/42/05/534205a7d1f6ef5ad6e5e43c2e20a080.jpg"
+      );
+    }
+
+    .wall {
+      background-image: url(
+        "https://img.itch.zone/aW1hZ2UvNzU1NTE3LzQyMjIwNzYucG5n/794x1000/lkZTK0.png"
+      );
+    }
+
+    .chest {
+      background-image: url("box.jpg");
+    }
+
+    .vazza {
+      background-image: url("vaze.png");
+    }
+
+    .entity {
+      background-image: url("InShot_20260926_123015787.png");
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="game"></div>
+
+  <script defer src="../../js/demos/props/state.js"></script>
+  <script defer src="../../js/demos/props/create-map.js"></script>
+  <script defer src="../../js/demos/props/bootstrap.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+const inventory = {
+  items: [],
+  maxSlots: 12,
+  quickSlots: [null, null, null],
+  selectedQuickSlot: 0,
+  isOpen: false,
+  add: InventoryAdd,
+  remove: InventoryRemove,
+  use: InventoryUse,
+  selectQuickSlot: InventorySelectQuickSlot,
+  useQuickSlot: InventoryUseQuickSlot,
+  moveInventoryItemToQuick: InventoryMoveInventoryItemToQuick,
+  moveQuickItemToInventory: InventoryMoveQuickItemToInventory,
+  toggle: InventoryToggle,
+  close: InventoryClose,
+  render: InventoryRender,
+  enableDrop: InventoryEnableDrop,
+  renderQuickbar: InventoryRenderQuickbar,
+  info: InventoryInfo
+};

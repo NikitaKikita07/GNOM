@@ -1,0 +1,301 @@
+{
+  "maps": [
+    {
+      "id": "map1",
+      "name": "Карта 1",
+      "map": [
+        "##############",
+        "#GGGGGGGGGUGG#",
+        "#GGSSSSGAGCCGG",
+        "#GGSSSSGGWWGG#",
+        "#GGGGGGGGWWGG#",
+        "#GGG####GGGGG#",
+        "#GGG#SS#GGGGG#",
+        "#GUG####GGGGG#",
+        "#GGGGGGGGGGGG#",
+        "##############"
+      ],
+      "entities": {
+        "enemies": [
+          {
+            "id": "map1-drowner",
+            "name": "Утопец",
+            "x": 5,
+            "y": 1,
+            "hp": 40,
+            "maxHp": 40,
+            "damage": 8,
+            "visionSize": 5
+          }
+        ],
+        "chests": [
+          {
+            "id": "chest1",
+            "x": 10,
+            "y": 2,
+            "collected": false
+          },
+          {
+            "id": "chest2",
+            "x": 11,
+            "y": 2,
+            "collected": false
+          },
+          {
+            "id": "chest3",
+            "x": 2,
+            "y": 7,
+            "type": "unique",
+            "collected": false
+          },
+          {
+            "id": "chest3.1",
+            "x": 10,
+            "y": 1,
+            "type": "unique",
+            "collected": false
+          }
+        ]
+      },
+      "points": {
+        "spawn": {
+          "x": 1,
+          "y": 1
+        },
+        "exit": {
+          "x": 13,
+          "y": 2
+        }
+      },
+      "transitions": {
+        "target": "map2",
+        "to": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "map2",
+      "name": "Карта 2",
+      "map": [
+        "##############",
+        "GGGGGGGGGGGGG#",
+        "#GGSSSSGGGGGG#",
+        "#GGSSSSGGWWGG#",
+        "#####G########",
+        "#GGGGGGGGGGGG#",
+        "#GGGGSSGGGGGG#",
+        "#GUG####GGGGG#",
+        "#GGGGGGGGGGGGG",
+        "##############"
+      ],
+      "entities": {
+        "chests": [
+          {
+            "id": "chest4",
+            "x": 2,
+            "y": 7,
+            "type": "unique",
+            "collected": false
+          }
+        ]
+      },
+      "points": {
+        "spawn": {
+          "x": 0,
+          "y": 1
+        },
+        "exit": {
+          "x": 13,
+          "y": 8
+        }
+      },
+      "transitions": {
+        "target": "map3",
+        "to": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "map3",
+      "name": "Карта 3",
+      "map": [
+        "##############",
+        "GGGGGGGGGGGGG#",
+        "#GGSSSSGGGGGG#",
+        "#GGSSSSGGWWGG#",
+        "#GGGGGGGGWWGG#",
+        "####GGGGGGGGG#",
+        "#GGGGSSSSGGGG#",
+        "#GUGGSSSSGGGG#",
+        "#GGGGGGGGGGGGG",
+        "##############"
+      ],
+      "entities": {
+        "chests": [
+          {
+            "id": "chest4.1",
+            "x": 2,
+            "y": 7,
+            "type": "unique",
+            "collected": false
+          },
+          {
+            "id": "chest4.2",
+            "x": 10,
+            "y": 5,
+            "type": "common",
+            "collected": false
+          },
+          {
+            "id": "chest4.3",
+            "x": 5,
+            "y": 2,
+            "type": "unique",
+            "collected": false
+          }
+        ]
+      },
+      "points": {
+        "spawn": {
+          "x": 0,
+          "y": 1
+        },
+        "exit": {
+          "x": 13,
+          "y": 8
+        }
+      },
+      "transitions": {
+        "target": "map4",
+        "to": {
+          "x": 0,
+          "y": 1
+        }
+      }
+    },
+    {
+      "id": "map4",
+      "name": "Карта 4",
+      "map": [
+        "##############",
+        "GGGGGGGGGGGGG#",
+        "#GGSSGGGGSSGGG",
+        "#GGSSGGGGSSGG#",
+        "#GGGGGGGGGGGG#",
+        "####GGGGGG####",
+        "#GGGGSSSSGGGG#",
+        "#GUGGSSSSGGUG#",
+        "#GGGGGGGGGGGG#",
+        "##############"
+      ],
+      "entities": {
+        "chests": [
+          {
+            "id": "chest5.1",
+            "x": 2,
+            "y": 7,
+            "type": "unique",
+            "collected": false
+          },
+          {
+            "id": "chest5.2",
+            "x": 11,
+            "y": 7,
+            "type": "unique",
+            "collected": false
+          },
+          {
+            "id": "chest5.3",
+            "x": 6,
+            "y": 6,
+            "type": "common",
+            "collected": false
+          }
+        ]
+      },
+      "points": {
+        "spawn": {
+          "x": 0,
+          "y": 1
+        },
+        "exit": {
+          "x": 13,
+          "y": 2
+        }
+      },
+      "transitions": {
+        "target": "map5",
+        "to": {
+          "x": 0,
+          "y": 9
+        }
+      }
+    },
+ {
+  "id": "map5",
+  "name": "Карта 5 — Комната босса",
+  "map": [
+    "##############",
+    "#GGGGGGGGGGGG#",
+    "#GGSSSSGGSSGG#",
+    "#GGGGGGGGGGGG#",
+    "#GGGSSSSSSGGG#",
+    "#GGGSSGGSSGGG#",
+    "#GGGSSSSSSGGG#",
+    "#GGGGGSSGGGGGG",
+    "#GGGSSSSSSGGG#",
+    "GGGGSSGGSSGGG#",
+    "#GUGGGGGGGGUG#",
+    "#GGWWGGGGWWGG#",
+    "#GGWWGGGGWWGG#",
+    "##############"
+  ],
+  "entities": {
+    "chests": [
+      {
+        "id": "chest6.1",
+        "x": 2,
+        "y": 10,
+        "type": "unique",
+        "collected": false
+      },
+      {
+        "id": "chest6.2",
+        "x": 11,
+        "y": 10,
+        "type": "unique",
+        "collected": false
+      },
+      {
+        "id": "chest6.3",
+        "x": 7,
+        "y": 7,
+        "type": "unique",
+        "collected": false
+      }
+    ]
+  },
+  "points": {
+    "spawn": {
+      "x": 0,
+      "y": 7
+    },
+    "exit": {
+      "x": 13,
+      "y": 7
+    }
+  },
+  "transitions": {
+    "target": "map1",
+    "to": {
+      "x": 1,
+      "y": 1
+    }
+  }
+}
+  ]
+}

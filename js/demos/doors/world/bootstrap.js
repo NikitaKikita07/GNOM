@@ -1,0 +1,3 @@
+updatePlayerPosition();
+
+updateEnergy();
