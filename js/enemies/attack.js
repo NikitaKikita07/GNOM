@@ -7,3 +7,8 @@ Enemy.prototype.attack = function(target) {
     }
     target.takeDamage(this.damage);
   };
+
+
+
+
+  // 67
